@@ -4,130 +4,98 @@
 /* * selects ALL elements in the page */
 * {
   margin: 0;
-  /* removes default browser margin from all elements */
 
   padding: 0;
-  /* removes default padding browsers add */
-
+ 
   box-sizing: border-box;
-  /* makes width and height include padding and border 
-       which makes layout easier to control */
-
+ 
   font-family: "roboto", sans-serif;
-  /* sets Roboto as the default font for the whole website
-       if Roboto fails it will use a generic sans-serif font */
+
 }
 
 /* styling the whole page body */
 body {
   width: 100%;
-  /* body takes the full width of the browser */
 
   height: 100vh;
-  /* vh = viewport height
-       100vh means full height of the screen */
 
   background-color: #e0e0e0;
-  /* sets a light gray background for the page */
 
   display: flex;
-  /* activates flexbox layout inside body */
 
   justify-content: center;
-  /* horizontally centers the child element */
 
   align-items: center;
-  /* vertically centers the child element */
+
 }
 
 /* calculator box container */
 .calculator-container {
-  border: 1px solid #ccc;
-  /* adds a thin light gray border around the container */
 
+  border: 1px solid #ccc;
+  
   padding: 20px;
-  /* adds space inside the container between border and content */
 
   border-radius: 10px;
-  /* rounds the corners of the container */
-
+ 
   background-color: #f0f0f0;
-  /* light background color for calculator box */
-
+ 
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.726);
-  /* adds shadow under the container
-       values:
-       0 = horizontal offset
-       4px = vertical offset
-       8px = blur amount
-       rgba = shadow color with transparency */
+
 }
 
 /* styles for input field (calculator display) */
 input {
+
   width: 100%;
-  /* input takes full width of the container */
 
   padding: 15px;
-  /* creates space inside input for better readability */
-
+ 
   margin-bottom: 10px;
-  /* creates space below the input */
 
   border-radius: 5px;
-  /* slightly rounded corners */
 
   text-align: right;
-  /* aligns numbers to the right like real calculators */
 
   font-size: 24px;
-  /* increases text size for better visibility */
+
 }
 
 /* styling the placeholder text inside input */
 input::placeholder {
+
   color: #5c5656;
-  /* changes placeholder text color */
+
 }
 
 /* styling all calculator buttons */
 button {
   border: none;
-  /* removes default browser border */
 
   width: 60px;
-  /* button width */
 
   height: 60px;
-  /* button height */
 
   margin: 6px;
-  /* space around each button */
 
   font-size: 20px;
-  /* increases number size inside buttons */
 
   border-radius: 50%;
-  /* makes the button circular */
 
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.616);
-  /* adds small shadow under button for depth */
 
   background-color: #007bff;
-  /* blue background color */
 
   color: white;
-  /* button text color */
 
   cursor: pointer;
-  /* changes mouse cursor to pointer when hovering */
 
   transition: 0.3s ease;
-  /* makes hover effects smooth over 0.3 seconds */
+
 }
 
 /* style applied when mouse hovers over button */
 button:hover {
+  
   background-color: #0056b3;
-  /* darker blue color on hover to give interactive feedback */
 }
